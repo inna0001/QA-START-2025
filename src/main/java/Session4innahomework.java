@@ -6,9 +6,27 @@
  */
 
 
-public class Session4 {
+public class Session4innahomework {
 
     public static void main(String[] args) {
+        //1
+        String mail = "my.home.mail@gmail.com";
+        System.out.println(mail.indexOf("@") == mail.lastIndexOf("@"));
+
+        //2
+        if (mail.indexOf("@") == mail.lastIndexOf("@")) {
+            System.out.println("Не містить більше одного @");
+        } else {
+            System.out.println("Містить більше одного @");
+        }
+
+
+        //3
+        System.out.println(mail.substring(0,12).replace(".","_") + "@gmail.com");
+
+
+
+
         //1.1, 1.2, 1.3, 1.4
         //2.1, 2.2, 2.3, 2.4
         //3.1, 3.2, 3.3, 3.4

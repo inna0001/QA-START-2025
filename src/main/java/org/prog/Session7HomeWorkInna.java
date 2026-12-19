@@ -16,7 +16,7 @@ public class Session7HomeWorkInna {
         Plane planeInna = new Plane();
         planeInna.maxPassengers = 20;
         planeInna.currentAmount = 5;
-        planeInna.flightID = "AA-1000";
+      //  planeInna.flightID = "AA-1000";
 
         System.out.println(planeInna.flightID);
         System.out.println(planeInna.currentAmount);

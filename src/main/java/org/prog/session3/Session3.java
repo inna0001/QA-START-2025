@@ -62,7 +62,7 @@ public class Session3 {
 //        org.prog.session1.Car car = new org.prog.session1.Car();
 //        org.prog.session2.Car car2 = new org.prog.session2.Car();
 
-        //hm
+        //home work
         System.out.println("==============================");
 
         AndroidPhone androidPhone = new AndroidPhone();

@@ -1,5 +1,8 @@
 package org.prog.session3;
 
+import org.prog.session3.phones.AndroidPhone;
+import org.prog.session3.phones.IPhone;
+import org.prog.session3.phones.WinPhone;
 import org.prog.session3.poly.BMW;
 import org.prog.session3.poly.ICar;
 import org.prog.session3.poly.Mazda;
@@ -59,6 +62,19 @@ public class Session3 {
 //        org.prog.session1.Car car = new org.prog.session1.Car();
 //        org.prog.session2.Car car2 = new org.prog.session2.Car();
 
+        //hm
+        System.out.println("==============================");
+
+        AndroidPhone androidPhone = new AndroidPhone();
+        androidPhone.takePhoto();
+        IPhone iPhone = new IPhone();
+        iPhone.takePhoto();
+        WinPhone winPhone = new WinPhone();
+        winPhone.takePhoto();
+
+
+        mazda.driveTo();
+        mazda.driveTo(3, true);
 
     }
 

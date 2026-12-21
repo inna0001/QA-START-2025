@@ -19,6 +19,15 @@ public class Mazda implements ICar {
         System.out.println("Mazada stopping at " + stoppingAt);
     }
 
+
+    //hw
+    public void driveTo(int amountOfPassengers, boolean paySplit){
+        System.out.println("Passengers: " + amountOfPassengers + ", gas split: " + paySplit);
+    }
+    public void driveTo(){ driveTo(0, false);}
+
+
+
     public void manualGearSwitch(int gear) {
         System.out.println("Switch to " + gear);
     }

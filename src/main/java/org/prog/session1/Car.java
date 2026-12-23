@@ -6,6 +6,7 @@ import org.w3c.dom.css.CSSStyleRule;
 public class Car {
 
     public String color;
+    public String model;
 
     public void goTo() {
         System.out.println(color + " car is going somewhere");
@@ -15,14 +16,15 @@ public class Car {
     public boolean equals(Object obj) {
         if (obj instanceof Car) {
             Car car = (Car) obj;
-            return this.color.equals(car.color);
+            return this.color.equals(car.color) && this.model.equals(car.model);
         }
         return false;
     }
 
     @Override
     public int hashCode() {
-        return color.hashCode();
+
+        return (color+model).hashCode();
     }
 
     @Override

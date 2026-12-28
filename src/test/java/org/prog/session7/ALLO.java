@@ -31,6 +31,8 @@ public class ALLO {
         search.sendKeys(Keys.ENTER);
         driver.quit();
 
+        System.out.println("done!");
+
     }
 
 

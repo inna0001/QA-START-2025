@@ -50,6 +50,37 @@ public class RestTests {
 //                .get("results.findAll { it.gender == 'female' }.collect { it.name.first + ' ' + it.name.last }");
 //        System.out.println(values.size());
 
+
+
+        //HW
+        List<Integer> streetNumber = response.jsonPath()
+                .get("results.location.street.number");
+        System.out.println("Street Number - " + streetNumber);
+        Assert.assertFalse(streetNumber.isEmpty());
+
+
+
+
+        List<String> streetName = response.jsonPath()
+                .get("results.location.street.name");
+        System.out.println("Street Name - " + streetName);
+        Assert.assertFalse(streetName.isEmpty());
+
+
+
+
+        List<String> coordinatesLat = response.jsonPath()
+                .get("results.location.coordinates.latitude");
+        System.out.println("Latitude - " + coordinatesLat);
+        Assert.assertFalse(coordinatesLat.isEmpty());
+
+
+
+
+        List<String> coordinatesLon = response.jsonPath()
+                .get("results.location.coordinates.longitude");
+        System.out.println("Longitude - " + coordinatesLon);
+        Assert.assertFalse(coordinatesLon.isEmpty());
     }
 
     @Test
@@ -73,7 +104,7 @@ public class RestTests {
         requestSpecification.baseUri(baseUri);
         requestSpecification.basePath("api/");
 
-        requestSpecification.queryParam("inc", "gender,name,nat");
+        requestSpecification.queryParam("inc", "gender,name,nat,location");
         requestSpecification.queryParam("results", 3);
         requestSpecification.queryParam("noinfo");
         return requestSpecification;
